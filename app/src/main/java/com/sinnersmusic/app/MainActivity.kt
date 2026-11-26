@@ -141,7 +141,7 @@ private fun SinnersMusicScreen() {
         Spacer(Modifier.height(22.dp))
         Row(verticalAlignment = Alignment.CenterVertically) {
             Image(
-                painter = painterResource(id = R.mipmap.ic_launcher),
+                painter = painterResource(id = R.drawable.ic_launcher_foreground),
                 contentDescription = "Sinners Music metallic ghost logo",
                 modifier = Modifier.size(48.dp).clip(RoundedCornerShape(15.dp)),
             )
